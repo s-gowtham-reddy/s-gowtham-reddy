@@ -1,107 +1,57 @@
-<img src="hero.svg" width="100%" alt="Gowtham Reddy — Data Engineer. Data systems, applied AI, software. An illustrated data pipeline." />
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="panda-workbench.gif"><img src="panda-workbench.png" width="100%" alt="Gowtham Reddy, Data Engineer and Builder. Pixel art of Panda at a computer with a little cat." /></picture>
 
-<p align="center"><b><a href="https://gowtham-reddy-portfolio.vercel.app/">PORTFOLIO ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/gowtham-work/">LINKEDIN ↗</a> &nbsp; · &nbsp; <a href="https://github.com/s-gowtham-reddy?tab=repositories">REPOSITORIES ↗</a></b></p>
+<p align="center"><a href="https://gowtham-reddy-portfolio.vercel.app/"><b>My corner of the internet ↗</b></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/gowtham-work/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp; <a href="https://github.com/s-gowtham-reddy?tab=repositories"><b>All the experiments ↗</b></a></p>
 
-## 01 — The person behind the commits
+# Hello, internet.
 
-I'm **Syamala Gowtham Reddy**, a data engineer with a background in Computer Science & Engineering (Data Science) and hands-on software engineering internship experience. I like the part of engineering where ideas meet messy inputs, real constraints, and actual users.
+I'm **Syamala Gowtham Reddy** (Panda), a **Data Engineer** with a CSE (Data Science) background. I like building things, investigating why they break, and making the next version a little better.
 
-I work with data pipelines, automation, machine learning, and APIs. My goal is to build systems that make information useful, not just systems that look good in a diagram.
+My favorite kind of project has a strange input, an interesting problem, and a useful output. Sometimes it's a dataset. Sometimes it's a song. Sometimes it's a cat-themed chat app. The common thread is software that does something real.
 
-> “It works on my machine” is a milestone. It is not a deployment strategy.
+## Things that escaped my laptop
 
-## 02 — From classroom to production
+| Project | What it's about |
+| :--- | :--- |
+| 🎧 **[UnBraid](https://github.com/s-gowtham-reddy/UnBraid)** | Pull a song apart into up to six stems (including vocals); mix, mute, solo, loop, export. <br><sub>FastAPI · React · Demucs</sub> |
+| ✈ **[Flight Safety System](https://github.com/s-gowtham-reddy/flight_safety_system)** | Machine learning and visual analytics for flight risk estimation. <br><sub>Python · scikit-learn · data analysis</sub> |
+| 🐈 **[Meet the Cat](https://github.com/s-gowtham-reddy/meet-the-cat)** | Anonymous, real-time chat. Yes, there are cats. <br><sub>React · Node.js · Socket.IO</sub> |
+| ↳ **[IoT Telemetry](https://github.com/s-gowtham-reddy/gowthamreddy-homeassistant-mqtt)** | Sensor readings into MQTT, then into Home Assistant. A small end-to-end data pipeline. <br><sub>Python · MQTT · Mosquitto</sub> |
+| ⌘ **[LLM Code Reviewer](https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer)** | Make code feedback easier to understand and act on. <br><sub>LLMs · JavaScript · APIs</sub> |
+| ◇ **[Portfolio](https://github.com/s-gowtham-reddy/PortFolio)** | A place for everything I can't explain in a single README. <br><sub>TypeScript · React · Vercel</sub> |
 
-<table>
-<tr>
-<td width="33%" align="center"><h2>10</h2><b>Automation use cases</b><br>Migration from v11 to A360</td>
-<td width="33%" align="center"><h2>6</h2><b>Bots deployed</b><br>Production automation</td>
-<td width="33%" align="center"><h2>1</h2><b>Conference paper</b><br>Published research</td>
-</tr>
-</table>
+## A little history
 
-**Software Engineering Intern · Rigas Enterprise IT**  
-December 2025 – June 2026 · Workflow automation / RPA
+**2025–2026 · Software Engineering Intern, Rigas Enterprise IT**  
+Worked on RPA and workflow automation, migrating 10 use cases from Automation Anywhere v11 to A360 and deploying 6 bots to production. Integrated SQL Server data workflows, testing, documentation and exception handling.
 
-Migrated Automation Anywhere workflows, connected SQL Server to automated processes, implemented exception handling, tested bots, and supported production deployments. The experience taught me that a working script and a reliable system are two very different things.
+**2022–2026 · B.E. CSE, Data Science · Sathyabama Institute of Science and Technology**  
+Built projects in data science and applied AI, and published a conference research paper.
 
-**Education · Sathyabama Institute of Science and Technology**  
-B.E. Computer Science & Engineering, Data Science specialization (2022–2026). Published a conference research paper and developed an interest in applied research and data-driven decision-making.
+<details>
+<summary><b>Open the toolbox</b> &nbsp;▸&nbsp; Technical stack</summary>
+<br>
 
-## 03 — Selected work
+| Area | Tools and interests |
+| :--- | :--- |
+| Data | Python · SQL · ETL/ELT · data modeling · PySpark · Databricks |
+| Databases | SQL Server · MySQL · Oracle · MongoDB |
+| Machine learning and BI | Pandas · NumPy · scikit-learn · LLMs · Tableau · Power BI |
+| Software and automation | Java · FastAPI · Flask · React · Node.js · Automation Anywhere |
+| Infrastructure | Git · Docker · Linux · Vercel |
+| Exploring | Airflow · Kafka · Lakehouses · AWS · GCP |
 
-A collection of things I've actually built, from experimental ML to complete web applications. Click any illustration to explore its repository.
+</details>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/s-gowtham-reddy/UnBraid"><img src="01-unbraid.svg" width="100%" alt="UnBraid six-stem signal illustration" /></a>
-<h3><a href="https://github.com/s-gowtham-reddy/UnBraid">UnBraid ↗</a></h3>
-<p>What if you could take a song apart? An audio engineering web app that uses Demucs to isolate up to six stems, then lets users solo, mute, loop and export a mix.</p>
-<code>Python</code> <code>FastAPI</code> <code>Demucs</code> <code>React</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/s-gowtham-reddy/flight_safety_system"><img src="02-flight-risk.svg" width="100%" alt="Flight risk model concept illustration" /></a>
-<h3><a href="https://github.com/s-gowtham-reddy/flight_safety_system">Flight Safety & Risk Analysis ↗</a></h3>
-<p>Explores how historical flight data and machine learning can help estimate risk, identify patterns and present findings through visual analytics.</p>
-<code>Python</code> <code>Scikit-learn</code> <code>Data analytics</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer"><img src="03-code-review.svg" width="100%" alt="Code diff and review illustration" /></a>
-<h3><a href="https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer">LLM Code Reviewer ↗</a></h3>
-<p>AI-assisted code review for understanding quality issues and potential improvements. An experiment in making developer feedback easier to act on.</p>
-<code>LLMs</code> <code>JavaScript</code> <code>API integration</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/s-gowtham-reddy/meet-the-cat"><img src="04-meet-the-cat.svg" width="100%" alt="Real-time chat message illustration" /></a>
-<h3><a href="https://github.com/s-gowtham-reddy/meet-the-cat">Meet the Cat ↗</a></h3>
-<p>Anonymous real-time chat with private rooms, a playful interface and cross-device responsiveness. A little less serious than the rest of my code.</p>
-<code>React</code> <code>Node.js</code> <code>Socket.IO</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/s-gowtham-reddy/gowthamreddy-homeassistant-mqtt"><img src="05-iot-telemetry.svg" width="100%" alt="MQTT connected sensor data illustration" /></a>
-<h3><a href="https://github.com/s-gowtham-reddy/gowthamreddy-homeassistant-mqtt">IoT Telemetry ↗</a></h3>
-<p>A small real-time data pipeline: Python sensor readings, Mosquitto MQTT messaging, and Home Assistant dashboards.</p>
-<code>Python</code> <code>MQTT</code> <code>IoT</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/s-gowtham-reddy/PortFolio"><img src="06-portfolio.svg" width="100%" alt="Portfolio interface illustration" /></a>
-<h3><a href="https://github.com/s-gowtham-reddy/PortFolio">Developer Portfolio ↗</a></h3>
-<p>My home on the web, bringing together the projects, skills and engineering experience that don't fit into one README.</p>
-<code>TypeScript</code> <code>React</code> <code>Vercel</code>
-</td>
-</tr>
-</table>
+<details>
+<summary><b>Open the other drawer</b> &nbsp;▸&nbsp; Interests beyond code</summary>
+<br>
 
-## 04 — The engineering stack
+- Music and audio engineering experiments
+- Anime and creative technology
+- Research, open source, data systems and building side projects
 
-| What I do | Tools I use / explore |
-| --- | --- |
-| **Data engineering** | Python · SQL · ETL / ELT · Data modeling · PySpark · Databricks |
-| **Databases** | SQL Server · MySQL · Oracle · MongoDB |
-| **AI and analytics** | Pandas · NumPy · scikit-learn · LLMs · Tableau · Power BI |
-| **Backend and automation** | FastAPI · Flask · REST APIs · Automation Anywhere A360 |
-| **Software and infrastructure** | Java · React · Node.js · Git · Docker · Linux · Vercel |
-| **Exploring next** | Apache Airflow · Kafka · Lakehouse architecture · AWS · GCP |
-
-## 05 — Outside the terminal
-
-**Interests:** Music technology, anime, AI research, open-source software, product-building and figuring out how things work. I love the moment when a seemingly small idea becomes a usable tool.
-
-**What I'm learning:** How to make data systems reliable, how to deploy applications without unnecessary complexity, and how to explain technical work clearly.
+</details>
 
 ---
 
-<div align="center">
-
-<h3>Always curious. Always building.</h3>
-
-If you're working on data infrastructure, applied AI or an interesting engineering problem, let's talk.
-
-<a href="https://www.linkedin.com/in/gowtham-work/"><b>Connect on LinkedIn ↗</b></a> &nbsp; · &nbsp; <a href="https://gowtham-reddy-portfolio.vercel.app/"><b>Explore my portfolio ↗</b></a>
-
-</div>
+<p align="center"><i>“Works on my machine” is the opening scene, not the end credits.</i><br><br><b>Thanks for stopping by the workbench.</b></p>
