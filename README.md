@@ -21,8 +21,7 @@ My favorite kind of project has a strange input, an interesting problem, and a u
 
 ## A little history
 
-**2025–2026 · Software Engineering Intern, Rigas Enterprise IT**  
-Worked on RPA and workflow automation, migrating 10 use cases from Automation Anywhere v11 to A360 and deploying 6 bots to production. Integrated SQL Server data workflows, testing, documentation and exception handling.
+
 
 **2022–2026 · B.E. CSE, Data Science · Sathyabama Institute of Science and Technology**  
 Built projects in data science and applied AI, and published a conference research paper.
