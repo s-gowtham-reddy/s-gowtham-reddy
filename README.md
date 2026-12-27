@@ -13,11 +13,11 @@ My favorite kind of project has a strange input, an interesting problem, and a u
 | Project | What it's about |
 | :--- | :--- |
 | 🎧 **[UnBraid](https://github.com/s-gowtham-reddy/UnBraid)** | Pull a song apart into up to six stems (including vocals); mix, mute, solo, loop, export. <br><sub>FastAPI · React · Demucs</sub> |
-| ✈ **[Flight Safety System](https://github.com/s-gowtham-reddy/flight_safety_system)** | Machine learning and visual analytics for flight risk estimation. <br><sub>Python · scikit-learn · data analysis</sub> |
-| 🐈 **[Meet the Cat](https://github.com/s-gowtham-reddy/meet-the-cat)** | Anonymous, real-time chat. Yes, there are cats. <br><sub>React · Node.js · Socket.IO</sub> |
+|  **[Flight Safety System](https://github.com/s-gowtham-reddy/flight_safety_system)** | Machine learning and visual analytics for flight risk estimation. <br><sub>Python · scikit-learn · data analysis</sub> |
+| **[Meet the Cat](https://github.com/s-gowtham-reddy/meet-the-cat)** | Anonymous, real-time chat. Yes, there are cats. <br><sub>React · Node.js · Socket.IO</sub> |
 | ↳ **[IoT Telemetry](https://github.com/s-gowtham-reddy/gowthamreddy-homeassistant-mqtt)** | Sensor readings into MQTT, then into Home Assistant. A small end-to-end data pipeline. <br><sub>Python · MQTT · Mosquitto</sub> |
-| ⌘ **[LLM Code Reviewer](https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer)** | Make code feedback easier to understand and act on. <br><sub>LLMs · JavaScript · APIs</sub> |
-| ◇ **[Portfolio](https://github.com/s-gowtham-reddy/PortFolio)** | A place for everything I can't explain in a single README. <br><sub>TypeScript · React · Vercel</sub> |
+|  **[LLM Code Reviewer](https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer)** | Make code feedback easier to understand and act on. <br><sub>LLMs · JavaScript · APIs</sub> |
+|  **[Portfolio](https://github.com/s-gowtham-reddy/PortFolio)** | A place for everything I can't explain in a single README. <br><sub>TypeScript · React · Vercel</sub> |
 
 ## A little history
 
