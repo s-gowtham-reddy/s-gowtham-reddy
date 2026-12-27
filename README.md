@@ -1,96 +1,107 @@
-<div align="center">
+<img src="hero.svg" width="100%" alt="Gowtham Reddy — Data Engineer. Data systems, applied AI, software. An illustrated data pipeline." />
 
-# Hi, I'm Gowtham Reddy 👋
+<p align="center"><b><a href="https://gowtham-reddy-portfolio.vercel.app/">PORTFOLIO ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/gowtham-work/">LINKEDIN ↗</a> &nbsp; · &nbsp; <a href="https://github.com/s-gowtham-reddy?tab=repositories">REPOSITORIES ↗</a></b></p>
 
-### DATA ENGINEER · SOFTWARE ENGINEERING · APPLIED AI
+## 01 — The person behind the commits
 
-*Turning raw data into reliable systems, and ideas into products people can use.*
+I'm **Syamala Gowtham Reddy**, a data engineer with a background in Computer Science & Engineering (Data Science) and hands-on software engineering internship experience. I like the part of engineering where ideas meet messy inputs, real constraints, and actual users.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://gowtham-reddy-portfolio.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowtham-work/)
+I work with data pipelines, automation, machine learning, and APIs. My goal is to build systems that make information useful, not just systems that look good in a diagram.
 
-</div>
+> “It works on my machine” is a milestone. It is not a deployment strategy.
 
----
+## 02 — From classroom to production
 
-## ⚡ About me
+<table>
+<tr>
+<td width="33%" align="center"><h2>10</h2><b>Automation use cases</b><br>Migration from v11 to A360</td>
+<td width="33%" align="center"><h2>6</h2><b>Bots deployed</b><br>Production automation</td>
+<td width="33%" align="center"><h2>1</h2><b>Conference paper</b><br>Published research</td>
+</tr>
+</table>
 
-I'm a Data Engineer with a Computer Science and Engineering background specializing in Data Science. I enjoy working across data, machine learning, backend development and automation, especially when a project goes from an idea to something real.
+**Software Engineering Intern · Rigas Enterprise IT**  
+December 2025 – June 2026 · Workflow automation / RPA
 
-- 🎓 B.E. Computer Science & Engineering (Data Science) · Sathyabama Institute of Science and Technology · 2022–2026
-- 💼 Software engineering internship experience in workflow automation and RPA
-- 📚 Published a conference research paper; interested in applied machine learning and data-driven decision-making
-- 🔭 Exploring modern data platforms, ETL/ELT pipelines, cloud infrastructure and AI engineering
+Migrated Automation Anywhere workflows, connected SQL Server to automated processes, implemented exception handling, tested bots, and supported production deployments. The experience taught me that a working script and a reliable system are two very different things.
 
-## 🛠️ My toolkit
+**Education · Sathyabama Institute of Science and Technology**  
+B.E. Computer Science & Engineering, Data Science specialization (2022–2026). Published a conference research paper and developed an interest in applied research and data-driven decision-making.
 
-<div align="center">
+## 03 — Selected work
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
-| Area | Tools & interests |
-| :--- | :--- |
-| **Data engineering** | SQL, ETL pipelines, data modeling, PySpark, Databricks |
-| **AI & analytics** | Python, Pandas, NumPy, scikit-learn, LLM integration, Tableau, Power BI |
-| **Backend & automation** | REST APIs, FastAPI, Flask, Automation Anywhere A360, SQL Server |
-| **Software & cloud** | Java, React, Node.js, Docker, Git, Linux; exploring AWS and GCP |
-
-## 🚀 Featured projects
+A collection of things I've actually built, from experimental ML to complete web applications. Click any illustration to explore its repository.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🎧 <a href="https://github.com/s-gowtham-reddy/UnBraid">UnBraid</a></h3>
-AI-powered audio source separation. Isolate up to six stems, mix, mute, solo, loop and export audio.<br><br><code>Python</code> <code>FastAPI</code> <code>Demucs</code> <code>React</code>
+<a href="https://github.com/s-gowtham-reddy/UnBraid"><img src="01-unbraid.svg" width="100%" alt="UnBraid six-stem signal illustration" /></a>
+<h3><a href="https://github.com/s-gowtham-reddy/UnBraid">UnBraid ↗</a></h3>
+<p>What if you could take a song apart? An audio engineering web app that uses Demucs to isolate up to six stems, then lets users solo, mute, loop and export a mix.</p>
+<code>Python</code> <code>FastAPI</code> <code>Demucs</code> <code>React</code>
 </td>
 <td width="50%" valign="top">
-<h3>✈️ <a href="https://github.com/s-gowtham-reddy/flight_safety_system">Flight Safety & Risk Analysis</a></h3>
-Applied machine learning to estimate flight risk and visualize safety patterns.<br><br><code>Python</code> <code>Machine Learning</code> <code>Data Visualization</code>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🤖 <a href="https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer">LLM Code Reviewer</a></h3>
-An AI-assisted tool for reviewing code and explaining improvements.<br><br><code>LLMs</code> <code>JavaScript</code> <code>APIs</code>
-</td>
-<td width="50%" valign="top">
-<h3>🐈 <a href="https://github.com/s-gowtham-reddy/meet-the-cat">Meet the Cat</a></h3>
-Real-time anonymous chat with private rooms, interactive effects and responsive design.<br><br><code>React</code> <code>Node.js</code> <code>Socket.IO</code>
+<a href="https://github.com/s-gowtham-reddy/flight_safety_system"><img src="02-flight-risk.svg" width="100%" alt="Flight risk model concept illustration" /></a>
+<h3><a href="https://github.com/s-gowtham-reddy/flight_safety_system">Flight Safety & Risk Analysis ↗</a></h3>
+<p>Explores how historical flight data and machine learning can help estimate risk, identify patterns and present findings through visual analytics.</p>
+<code>Python</code> <code>Scikit-learn</code> <code>Data analytics</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>📡 <a href="https://github.com/s-gowtham-reddy/gowthamreddy-homeassistant-mqtt">IoT Sensor Monitoring</a></h3>
-Real-time sensor telemetry using MQTT, Home Assistant and Python.<br><br><code>MQTT</code> <code>Python</code> <code>IoT</code>
+<a href="https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer"><img src="03-code-review.svg" width="100%" alt="Code diff and review illustration" /></a>
+<h3><a href="https://github.com/s-gowtham-reddy/LLM-powered-code-reviewer">LLM Code Reviewer ↗</a></h3>
+<p>AI-assisted code review for understanding quality issues and potential improvements. An experiment in making developer feedback easier to act on.</p>
+<code>LLMs</code> <code>JavaScript</code> <code>API integration</code>
 </td>
 <td width="50%" valign="top">
-<h3>🌐 <a href="https://github.com/s-gowtham-reddy/PortFolio">Developer Portfolio</a></h3>
-A showcase of my work across data engineering, AI and software development.<br><br><code>TypeScript</code> <code>React</code> <code>Vercel</code>
+<a href="https://github.com/s-gowtham-reddy/meet-the-cat"><img src="04-meet-the-cat.svg" width="100%" alt="Real-time chat message illustration" /></a>
+<h3><a href="https://github.com/s-gowtham-reddy/meet-the-cat">Meet the Cat ↗</a></h3>
+<p>Anonymous real-time chat with private rooms, a playful interface and cross-device responsiveness. A little less serious than the rest of my code.</p>
+<code>React</code> <code>Node.js</code> <code>Socket.IO</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/s-gowtham-reddy/gowthamreddy-homeassistant-mqtt"><img src="05-iot-telemetry.svg" width="100%" alt="MQTT connected sensor data illustration" /></a>
+<h3><a href="https://github.com/s-gowtham-reddy/gowthamreddy-homeassistant-mqtt">IoT Telemetry ↗</a></h3>
+<p>A small real-time data pipeline: Python sensor readings, Mosquitto MQTT messaging, and Home Assistant dashboards.</p>
+<code>Python</code> <code>MQTT</code> <code>IoT</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/s-gowtham-reddy/PortFolio"><img src="06-portfolio.svg" width="100%" alt="Portfolio interface illustration" /></a>
+<h3><a href="https://github.com/s-gowtham-reddy/PortFolio">Developer Portfolio ↗</a></h3>
+<p>My home on the web, bringing together the projects, skills and engineering experience that don't fit into one README.</p>
+<code>TypeScript</code> <code>React</code> <code>Vercel</code>
 </td>
 </tr>
 </table>
 
-## 💼 Experience & research
+## 04 — The engineering stack
 
-**Software Engineering Intern · RPA / Workflow Automation**
+| What I do | Tools I use / explore |
+| --- | --- |
+| **Data engineering** | Python · SQL · ETL / ELT · Data modeling · PySpark · Databricks |
+| **Databases** | SQL Server · MySQL · Oracle · MongoDB |
+| **AI and analytics** | Pandas · NumPy · scikit-learn · LLMs · Tableau · Power BI |
+| **Backend and automation** | FastAPI · Flask · REST APIs · Automation Anywhere A360 |
+| **Software and infrastructure** | Java · React · Node.js · Git · Docker · Linux · Vercel |
+| **Exploring next** | Apache Airflow · Kafka · Lakehouse architecture · AWS · GCP |
 
-- Worked on migration of 10 existing automation use cases from Automation Anywhere v11 to A360; helped deploy six bots to production.
-- Integrated SQL Server data workflows, scheduled automation, exception handling, testing and documentation.
-- Published a conference research paper during my academic journey. I'm interested in applying research to practical engineering problems.
+## 05 — Outside the terminal
 
-## 🌱 Beyond the code
+**Interests:** Music technology, anime, AI research, open-source software, product-building and figuring out how things work. I love the moment when a seemingly small idea becomes a usable tool.
 
-I enjoy experimenting with music technology, building side projects, watching anime and learning how systems work. I'm particularly curious about distributed data systems, open-source software, AI and practical product development.
+**What I'm learning:** How to make data systems reliable, how to deploy applications without unnecessary complexity, and how to explain technical work clearly.
+
+---
 
 <div align="center">
 
-**Build. Learn. Iterate.**
+<h3>Always curious. Always building.</h3>
 
-Always open to discussing data engineering, software, research and interesting ideas.
+If you're working on data infrastructure, applied AI or an interesting engineering problem, let's talk.
+
+<a href="https://www.linkedin.com/in/gowtham-work/"><b>Connect on LinkedIn ↗</b></a> &nbsp; · &nbsp; <a href="https://gowtham-reddy-portfolio.vercel.app/"><b>Explore my portfolio ↗</b></a>
 
 </div>
